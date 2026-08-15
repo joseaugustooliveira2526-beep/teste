@@ -340,4 +340,4 @@ async def reg(ctx):
     rg =(154875)
     await ctx.send(f"ola usuario {ctx.author.name} seu rg e {rg}")  
 
-
+bot.run(os.getenv("DISCORD_TOKEN"))
